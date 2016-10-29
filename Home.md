@@ -6,4 +6,4 @@
 
 ### Vim
 
-- [[Practical Vim|practical-vim]]
+- [[Practical Vim|Practical Vim]]
